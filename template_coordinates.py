@@ -949,4 +949,13 @@ TEMPLATE_COORDINATES = {
             (676, 738),
         ]
     },
+    "Gosford (Digital) - 22501-D - NEW.png": {
+        "split_ratio": [1.0],
+        "LHS": [
+            (820, 650),
+            (1386, 654),
+            (1386, 900),
+            (820, 900),
+        ]
+    },
 }
